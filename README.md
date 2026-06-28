@@ -17,4 +17,4 @@ A responsive web application that fetches GitHub user information using the GitH
 - GitHub REST API
 
 ## Author
-Bhavya
+Bhavya# github-profile-finder
